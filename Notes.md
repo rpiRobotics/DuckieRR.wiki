@@ -15,5 +15,6 @@
 * I have still been working on Lane Line info, and haven't totally gotten everything working I don't think.
   * This is a great candidate for replacing the algorithm as I believe there are many other ways to do this and the bayesian grid filtering approach seems fairly complicated.
   * You may have noticed that I created a 'Launch File' and experimented with launching multiple nodes at once ('LaunchLaneInfo.in.py') This was the intended goal, but currently it doesn't work as I want. I wanted something like this so that the user does not have to go and launch all of them manually.. but because they aren't started as separate processes it really slows everything down to do it this way. If you try launching each of them separately you will see a higher throughput.
-  * LaneInfoNode.py is an attempt to remove the three levels of nodes and combine the functionality necessary for lane info into only one node. This still isn't fully fleshed out as it seems like the acquired latency continues to increase the longer it runs which makes it seem like it is processing really 'old' images. This also loses the advantage of the ground projection node being usable for other things... (the line detector node wasn't really used for anything else)
+  * LaneInfoNode.py is an attempt to remove the three levels of nodes and combine the functionality necessary for lane info into only one node. I believe it works, but is still slow...
+
 
